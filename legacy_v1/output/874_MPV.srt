@@ -1,0 +1,115 @@
+1
+00:00:00,300 --> 00:00:05,825
+Reply 404. Interactive video retrieval with multi-event temporal alignment.
+
+2
+00:00:06,450 --> 00:00:09,790
+A video search task can describe several events.
+
+3
+00:00:09,790 --> 00:00:12,590
+Under time pressure, you must find candidates, verify
+
+4
+00:00:12,590 --> 00:00:15,398
+what happens, and select the answer interval.
+
+5
+00:00:18,450 --> 00:00:21,910
+Consider driving along a palm-lined boulevard, approaching church
+
+6
+00:00:21,910 --> 00:00:25,210
+spires, then looking through a car window.
+
+7
+00:00:25,210 --> 00:00:28,070
+Searching separately can return different videos, or the
+
+8
+00:00:28,070 --> 00:00:29,297
+wrong event order.
+
+9
+00:00:32,450 --> 00:00:36,430
+Reply 404 combines visual search, on-screen text, speech
+
+10
+00:00:36,430 --> 00:00:38,990
+transcripts, and object filters.
+
+11
+00:00:38,990 --> 00:00:40,950
+Visual embeddings use FAISS;
+
+12
+00:00:40,950 --> 00:00:45,390
+text uses Elasticsearch; object counts use SQLite.
+
+13
+00:00:45,390 --> 00:00:48,262
+A shared frame identifier connects their results.
+
+14
+00:00:49,450 --> 00:00:52,450
+GEMTRA selects event candidates inside the same video
+
+15
+00:00:52,450 --> 00:00:55,630
+and checks the required temporal relations.
+
+16
+00:00:55,630 --> 00:00:57,930
+For this ordered query, every event must follow
+
+17
+00:00:57,930 --> 00:01:02,110
+the previous one. Invalid combinations are rejected.
+
+18
+00:01:02,110 --> 00:01:04,730
+The remaining sequences are ranked together.
+
+19
+00:01:04,730 --> 00:01:08,971
+Other queries can specify overlap, proximity, or an optional event.
+
+20
+00:01:14,450 --> 00:01:16,990
+The Video Inspector brings the sequence into a
+
+21
+00:01:16,990 --> 00:01:20,170
+frame-stepping player. Check each event, mark the start
+
+22
+00:01:20,170 --> 00:01:22,590
+and end, and queue the answer.
+
+23
+00:01:22,590 --> 00:01:24,810
+The DRES client previews the submission and asks
+
+24
+00:01:24,810 --> 00:01:28,750
+for confirmation. If the submission outcome is uncertain,
+
+25
+00:01:28,750 --> 00:01:31,324
+resending stays blocked until you check DRES.
+
+26
+00:01:39,450 --> 00:01:42,770
+On thirty-six author-written multi-event queries over one hundred
+
+27
+00:01:42,770 --> 00:01:47,770
+V3C1 videos, GEMTRA solved twenty-six, compared with twelve
+
+28
+00:01:47,770 --> 00:01:52,248
+for independent matching. Both used the same candidate pools.
+
+29
+00:01:54,450 --> 00:01:58,470
+Reply 404. Search, align, verify, and submit.

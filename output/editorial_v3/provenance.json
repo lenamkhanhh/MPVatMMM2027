@@ -1,0 +1,8 @@
+{
+  "narration_source": "audio_v2\\narration.wav",
+  "narration_sha256": "6531a236a42743129527dd31b78890f98c8052981ea0061b19a5a9d3ed61cb1b",
+  "voice": "Kokoro af_heart, unchanged narration",
+  "music": "Original v2 synthesized bed, remixed at -25dB relative to active narration RMS",
+  "imagery": "Snapshot of existing real keyframes and UI captures in remotion/public/editorial; see original public/provenance.json",
+  "design": "Original editorial v3; no generated visual imagery"
+}

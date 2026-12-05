@@ -1,17 +1,35 @@
 models/*
 !models/manifest.json
 media/
+__pycache__/
+.env
+# v2 build intermediates (regenerable with tools/*.py)
+remotion/node_modules/
+remotion/public/mix.wav
+audio_v2/music_bed.wav
+audio_v2/interface_fx.wav
 output/*
 !output/874_MPV.mp4
 !output/874_MPV.srt
-!output/874_MPV.ass
 !output/contact_sheet.jpg
 !output/verification.json
-!output/voice_timing.json
-!output/caption_alignment.json
-!output/layout/
 !output/review_frames/
-audio/*
-!audio/*.wav
-__pycache__/
-.env
+# picked versions ver1..ver10 and the viewer (see output/VERSIONS.md)
+!output/874_MPV_ver*.mp4
+!output/VERSIONS.md
+!output/viewer.html
+# not-picked variants, kept for reference
+!output/874_MPV_v2c_midnight.mp4
+!output/archive/
+# v2a reconstruction evidence (44 surviving stills + pixel comparison)
+!output/v2a_stills.html
+!output/v2_stills/
+!output/v2a_check/
+# editorial v3 cut: final video, subtitles and QA frames only (intermediates are regenerable)
+!output/editorial_v3/
+output/editorial_v3/mix.wav
+output/editorial_v3/narration_source.wav
+output/editorial_v3/video_silent.mp4
+output/editorial_v3/video_before_label_repair.mp4
+# v1 archive: the v1 MP4 copy is ignored (it stays in git history at fbeae99)
+legacy_v1/output/874_MPV_v1.mp4

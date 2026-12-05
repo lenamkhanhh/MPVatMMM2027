@@ -1,0 +1,36 @@
+{
+  "name": "reply404-mpv",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts MPV ../output/874_MPV_video.mp4 --codec=h264 --crf=16 --muted",
+    "still": "remotion still src/index.ts MPV"
+  },
+  "dependencies": {
+    "@fontsource-variable/mona-sans": "^5.3.0",
+    "@fontsource/geist": "^5.3.0",
+    "@fontsource/geist-mono": "^5.3.0",
+    "@fontsource/geist-pixel": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/mona-sans": "^5.3.0",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/layout-utils": "^4.0.548",
+    "@remotion/paths": "^4.0.548",
+    "@remotion/shapes": "^4.0.548",
+    "@remotion/transitions": "^4.0.548",
+    "@types/katex": "^0.16.8",
+    "@types/react": "^19.3.3",
+    "elkjs": "^0.12.2",
+    "katex": "^0.19.1",
+    "perfect-arrows": "^0.3.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548",
+    "typescript": "^7.0.2"
+  }
+}

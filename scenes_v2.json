@@ -1,0 +1,132 @@
+[
+  {
+    "id": "hook",
+    "source": "v115 §1: VBS tasks within 3–5 minutes each",
+    "lines": [
+      {
+        "text": "A live search competition. Three to five minutes per task.",
+        "speech": "A live search competition. Three to five minutes per task."
+      },
+      {
+        "text": "And a task that describes not one moment, but a chain of them.",
+        "speech": "And a task that describes not one moment, but a chain of them."
+      }
+    ]
+  },
+  {
+    "id": "task",
+    "source": "v115 §1 example query; stage texts verbatim from the V3C1 capture of 25 Oct 2026 (query v3c_draft_05)",
+    "lines": [
+      {
+        "text": "Driving down a palm-lined boulevard, then toward distant church spires, then looking out of the car window.",
+        "speech": "Driving down a palm lined boulevard, then toward distant church spires, then looking out of the car window."
+      },
+      {
+        "text": "At the Video Browser Showdown, you must find that chain, check it, mark its start and end, and submit in time.",
+        "speech": "At the Video Browser Showdown, you must find that chain, check it, mark its start and end, and submit in time."
+      }
+    ]
+  },
+  {
+    "id": "problem",
+    "source": "v115 §1: searched alone, the best matches come from different videos or in the wrong order",
+    "lines": [
+      {
+        "text": "If you search for each event alone, the best matches come from different videos, or in the wrong order.",
+        "speech": "If you search for each event alone, the best matches come from different videos, or in the wrong order."
+      }
+    ]
+  },
+  {
+    "id": "system",
+    "source": "v115 §2, Table 1, Fig. 1, Eq. 1",
+    "lines": [
+      {
+        "text": "Reply 404 splits every video into keyframes and indexes them four ways.",
+        "speech": "Reply four oh four splits every video into keyframes, and indexes them four ways."
+      },
+      {
+        "text": "Visual embeddings go to FAISS. On-screen text and speech go to Elasticsearch. Object counts go to SQLite.",
+        "speech": "Visual embeddings go to face. On screen text and speech go to elastic search. Object counts go to S Q Lite."
+      },
+      {
+        "text": "One shared frame ID joins them, and the channel scores are fused.",
+        "speech": "One shared frame I D joins them, and the channel scores are fused."
+      }
+    ]
+  },
+  {
+    "id": "gemtra",
+    "source": "v115 §3, Eq. 3; beam B = 64 in the evaluation (§5); Fig. 2: V3C_00772 ranked first",
+    "lines": [
+      {
+        "text": "GEMTRA scores all events together, inside one video.",
+        "speech": "Gemtra scores all events together, inside one video."
+      },
+      {
+        "text": "It adds one event at a time, rejects any choice that breaks a required relation, and keeps only the best partial sequences.",
+        "speech": "It adds one event at a time, rejects any choice that breaks a required relation, and keeps only the best partial sequences."
+      },
+      {
+        "text": "Relations can be before, overlap, near, or an optional event that may be absent.",
+        "speech": "Relations can be before, overlap, near, or an optional event that may be absent."
+      },
+      {
+        "text": "For our query, the correct video ranks first.",
+        "speech": "For our query, the correct video ranks first."
+      }
+    ]
+  },
+  {
+    "id": "inspector",
+    "source": "v115 §4, Fig. 3: events at 0:16, 0:30, 1:03; L/R at 0:12 and 1:10",
+    "lines": [
+      {
+        "text": "The Video Inspector opens that sequence in a frame-stepping player.",
+        "speech": "The Video Inspector opens that sequence in a frame stepping player."
+      },
+      {
+        "text": "Check the events at 0:16, 0:30 and 1:03, mark the answer from 0:12 to 1:10, and push it to the queue.",
+        "speech": "Check the events at sixteen, thirty, and sixty three seconds. Mark the answer from twelve seconds to one minute ten, and push it to the queue."
+      }
+    ]
+  },
+  {
+    "id": "dres",
+    "source": "v115 §4 Duplicate-Safe Submission",
+    "lines": [
+      {
+        "text": "Each answer is previewed, confirmed, and sent once.",
+        "speech": "Each answer is previewed, confirmed, and sent once."
+      },
+      {
+        "text": "If the network drops and the outcome is uncertain, resending stays blocked until you check DRES.",
+        "speech": "If the network drops and the outcome is uncertain, resending stays blocked until you check dress."
+      }
+    ]
+  },
+  {
+    "id": "results",
+    "source": "v115 §5, Table 2 (V3C1, All column)",
+    "lines": [
+      {
+        "text": "Offline, on 36 multi-event queries over 100 V3C videos, with identical candidate pools,",
+        "speech": "Offline, on thirty six multi event queries over one hundred V three C videos, with identical candidate pools,"
+      },
+      {
+        "text": "GEMTRA solved 26. Independent matching solved 12.",
+        "speech": "Gemtra solved twenty six. Independent matching solved twelve."
+      }
+    ]
+  },
+  {
+    "id": "close",
+    "source": "v115 §6",
+    "lines": [
+      {
+        "text": "Reply 404. Search, align, verify, submit.",
+        "speech": "Reply four oh four. Search. Align. Verify. Submit."
+      }
+    ]
+  }
+]

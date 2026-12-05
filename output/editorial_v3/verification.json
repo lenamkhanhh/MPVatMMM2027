@@ -1,0 +1,44 @@
+{
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "nb_frames": "3600",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "5626"
+      }
+    ],
+    "format": {
+      "duration": "120.000000",
+      "size": "8231003"
+    }
+  },
+  "decode_errors": 0,
+  "loudness": {
+    "input_i": "-16.04",
+    "input_tp": "-1.44",
+    "input_lra": "5.40",
+    "input_thresh": "-27.12",
+    "output_i": "-16.17",
+    "output_tp": "-1.50",
+    "output_lra": "4.80",
+    "output_thresh": "-27.18",
+    "normalization_type": "dynamic",
+    "target_offset": "0.17"
+  },
+  "sha256": "436f0f8b6c6419b763c77b735d07db8a6fdf1e135d625980e9021c3041fc583c",
+  "review": "Frame/contact-sheet visual review; audio mix measured, not auditioned by a human",
+  "source": "remotion/src/editorial/index.tsx and timing.json"
+}

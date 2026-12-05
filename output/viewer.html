@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Reply 404 MPV · xem video</title>
+<style>
+  body { margin: 0; background: #060A14; color: #F5F8FC; font: 16px/1.4 system-ui, sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 24px; }
+  h1 { font-size: 22px; margin: 0 0 12px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  button { background: #141D31; color: #F5F8FC; border: 2px solid #40537A; border-radius: 8px; padding: 8px 14px; font: inherit; cursor: pointer; }
+  button[aria-pressed="true"] { border-color: #8ED2AD; color: #8ED2AD; }
+  video { width: 100%; background: #000; border-radius: 8px; }
+  p { color: #C8D2E0; margin: 10px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Reply 404 · MPV</h1>
+  <nav>
+    <button data-src="874_MPV_ver10_khop-giong-7-cho.mp4" aria-pressed="true">ver10 · khớp giọng 7 chỗ (mới nhất)</button>
+    <button data-src="874_MPV_ver9_relation-khop-giong.mp4">ver9 · thẻ relation khớp giọng</button>
+    <button data-src="874_MPV_ver8_ver6-4-sua.mp4">ver8 · ver6 + 4 sửa</button>
+    <button data-src="874_MPV_ver7_review-fixes.mp4">ver7 · sửa theo review</button>
+    <button data-src="874_MPV_ver6_chip-can-giua.mp4">ver6 · chip cân giữa</button>
+    <button data-src="874_MPV_ver5_canh-chinh.mp4">ver5 · căn chỉnh</button>
+    <button data-src="874_MPV_ver4_inspector-polish.mp4">ver4 · Inspector bản polish</button>
+    <button data-src="874_MPV_ver3_fix-4-cho.mp4">ver3 · sửa 4 chỗ</button>
+    <button data-src="874_MPV_ver2_polish-chu-to.mp4">ver2 · polish chữ to</button>
+    <button data-src="874_MPV_ver1_goc-v2a.mp4">ver1 · gốc v2a</button>
+    <button data-src="874_MPV_v2c_midnight.mp4">(không chọn) v2c Midnight</button>
+    <button data-src="874_MPV.mp4">(không chọn) v2b ELK</button>
+    <button data-src="../legacy_v1/output/874_MPV_v1.mp4">(không chọn) v1 Manim</button>
+  </nav>
+  <p><a href="v2a_check/compare.jpg" style="color:#8ED2AD">So sánh ảnh cũ ↔ dựng lại v2a</a> · <a href="v2a_stills.html" style="color:#8ED2AD">44 ảnh tĩnh v2a còn giữ</a></p>
+  <video id="v" src="874_MPV_ver10_khop-giong-7-cho.mp4" controls autoplay></video>
+  <p id="note">Đang phát: 874_MPV_ver10_khop-giong-7-cho.mp4</p>
+</main>
+<script>
+  const v = document.getElementById('v'), note = document.getElementById('note');
+  document.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    v.src = b.dataset.src + '?t=' + Date.now();
+    v.play();
+    note.textContent = 'Đang phát: ' + b.dataset.src;
+  }));
+</script>
+</body>
+</html>

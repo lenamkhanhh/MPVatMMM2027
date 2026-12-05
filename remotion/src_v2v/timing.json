@@ -1,0 +1,385 @@
+{
+ "fps": 30,
+ "total": 120.0,
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 9.554,
+   "from": 0,
+   "frames": 287,
+   "lines": [
+    {
+     "start": 0.902,
+     "end": 4.311,
+     "text": "A live search competition. Three to five minutes per task."
+    },
+    {
+     "start": 4.631,
+     "end": 7.965,
+     "text": "And a task that describes not one moment, but a chain of them."
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "start": 9.554,
+   "end": 24.451,
+   "from": 287,
+   "frames": 447,
+   "lines": [
+    {
+     "start": 10.004,
+     "end": 16.334,
+     "text": "Driving down a palm-lined boulevard, then toward distant church spires, then looking out of the car window."
+    },
+    {
+     "start": 16.654,
+     "end": 23.055,
+     "text": "At the Video Browser Showdown, you must find that chain, check it, mark its start and end, and submit in time."
+    }
+   ]
+  },
+  {
+   "id": "problem",
+   "start": 24.451,
+   "end": 32.442,
+   "from": 734,
+   "frames": 239,
+   "lines": [
+    {
+     "start": 24.901,
+     "end": 30.616,
+     "text": "If you search for each event alone, the best matches come from different videos, or in the wrong order."
+    }
+   ]
+  },
+  {
+   "id": "system",
+   "start": 32.442,
+   "end": 51.572,
+   "from": 973,
+   "frames": 574,
+   "lines": [
+    {
+     "start": 32.892,
+     "end": 37.975,
+     "text": "Reply 404 splits every video into keyframes and indexes them four ways."
+    },
+    {
+     "start": 38.295,
+     "end": 45.495,
+     "text": "Visual embeddings go to FAISS. On-screen text and speech go to Elasticsearch. Object counts go to SQLite."
+    },
+    {
+     "start": 45.815,
+     "end": 49.746,
+     "text": "One shared frame ID joins them, and the channel scores are fused."
+    }
+   ]
+  },
+  {
+   "id": "gemtra",
+   "start": 51.572,
+   "end": 73.598,
+   "from": 1547,
+   "frames": 661,
+   "lines": [
+    {
+     "start": 52.022,
+     "end": 55.213,
+     "text": "GEMTRA scores all events together, inside one video."
+    },
+    {
+     "start": 55.533,
+     "end": 63.068,
+     "text": "It adds one event at a time, rejects any choice that breaks a required relation, and keeps only the best partial sequences."
+    },
+    {
+     "start": 63.388,
+     "end": 68.323,
+     "text": "Relations can be before, overlap, near, or an optional event that may be absent."
+    },
+    {
+     "start": 68.643,
+     "end": 71.127,
+     "text": "For our query, the correct video ranks first."
+    }
+   ]
+  },
+  {
+   "id": "inspector",
+   "start": 73.598,
+   "end": 88.299,
+   "from": 2208,
+   "frames": 441,
+   "lines": [
+    {
+     "start": 74.048,
+     "end": 77.774,
+     "text": "The Video Inspector opens that sequence in a frame-stepping player."
+    },
+    {
+     "start": 78.094,
+     "end": 86.473,
+     "text": "Check the events at 0:16, 0:30 and 1:03, mark the answer from 0:12 to 1:10, and push it to the queue."
+    }
+   ]
+  },
+  {
+   "id": "dres",
+   "start": 88.299,
+   "end": 99.095,
+   "from": 2649,
+   "frames": 324,
+   "lines": [
+    {
+     "start": 88.749,
+     "end": 91.686,
+     "text": "Each answer is previewed, confirmed, and sent once."
+    },
+    {
+     "start": 92.006,
+     "end": 97.485,
+     "text": "If the network drops and the outcome is uncertain, resending stays blocked until you check DRES."
+    }
+   ]
+  },
+  {
+   "id": "results",
+   "start": 99.095,
+   "end": 113.004,
+   "from": 2973,
+   "frames": 417,
+   "lines": [
+    {
+     "start": 99.997,
+     "end": 107.148,
+     "text": "Offline, on 36 multi-event queries over 100 V3C videos, with identical candidate pools,"
+    },
+    {
+     "start": 107.468,
+     "end": 111.415,
+     "text": "GEMTRA solved 26. Independent matching solved 12."
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "start": 113.004,
+   "end": 120.0,
+   "from": 3390,
+   "frames": 210,
+   "lines": [
+    {
+     "start": 113.454,
+     "end": 117.529,
+     "text": "Reply 404. Search, align, verify, submit."
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.902,
+   "end": 4.311,
+   "text": "A live search competition. Three to five minutes per task."
+  },
+  {
+   "start": 4.631,
+   "end": 6.871,
+   "text": "And a task that describes not one moment,"
+  },
+  {
+   "start": 6.871,
+   "end": 7.965,
+   "text": "but a chain of them."
+  },
+  {
+   "start": 10.004,
+   "end": 12.174,
+   "text": "Driving down a palm-lined boulevard,"
+  },
+  {
+   "start": 12.174,
+   "end": 14.224,
+   "text": "then toward distant church spires,"
+  },
+  {
+   "start": 14.224,
+   "end": 16.334,
+   "text": "then looking out of the car window."
+  },
+  {
+   "start": 16.654,
+   "end": 19.973,
+   "text": "At the Video Browser Showdown, you must find that chain,"
+  },
+  {
+   "start": 19.973,
+   "end": 21.929,
+   "text": "check it, mark its start and end,"
+  },
+  {
+   "start": 21.929,
+   "end": 23.055,
+   "text": "and submit in time."
+  },
+  {
+   "start": 24.901,
+   "end": 26.881,
+   "text": "If you search for each event alone,"
+  },
+  {
+   "start": 26.881,
+   "end": 29.371,
+   "text": "the best matches come from different videos,"
+  },
+  {
+   "start": 29.371,
+   "end": 30.616,
+   "text": "or in the wrong order."
+  },
+  {
+   "start": 32.892,
+   "end": 36.886,
+   "text": "Reply 404 splits every video into keyframes and indexes"
+  },
+  {
+   "start": 36.886,
+   "end": 37.975,
+   "text": "them four ways."
+  },
+  {
+   "start": 38.295,
+   "end": 42.172,
+   "text": "Visual embeddings go to FAISS. On-screen text and speech"
+  },
+  {
+   "start": 42.172,
+   "end": 45.495,
+   "text": "go to Elasticsearch. Object counts go to SQLite."
+  },
+  {
+   "start": 45.815,
+   "end": 49.378,
+   "text": "One shared frame ID joins them, and the channel scores are"
+  },
+  {
+   "start": 49.378,
+   "end": 49.746,
+   "text": "fused."
+  },
+  {
+   "start": 52.022,
+   "end": 54.149,
+   "text": "GEMTRA scores all events together,"
+  },
+  {
+   "start": 54.149,
+   "end": 55.213,
+   "text": "inside one video."
+  },
+  {
+   "start": 55.533,
+   "end": 58.771,
+   "text": "It adds one event at a time, rejects any choice that"
+  },
+  {
+   "start": 58.771,
+   "end": 61.947,
+   "text": "breaks a required relation, and keeps only the best"
+  },
+  {
+   "start": 61.947,
+   "end": 63.068,
+   "text": "partial sequences."
+  },
+  {
+   "start": 63.388,
+   "end": 65.449,
+   "text": "Relations can be before, overlap,"
+  },
+  {
+   "start": 65.449,
+   "end": 68.323,
+   "text": "near, or an optional event that may be absent."
+  },
+  {
+   "start": 68.643,
+   "end": 71.127,
+   "text": "For our query, the correct video ranks first."
+  },
+  {
+   "start": 74.048,
+   "end": 76.532,
+   "text": "The Video Inspector opens that sequence in a"
+  },
+  {
+   "start": 76.532,
+   "end": 77.774,
+   "text": "frame-stepping player."
+  },
+  {
+   "start": 78.094,
+   "end": 81.479,
+   "text": "Check the events at 0:16, 0:30 and 1:03,"
+  },
+  {
+   "start": 81.479,
+   "end": 84.357,
+   "text": "mark the answer from 0:12 to 1:10,"
+  },
+  {
+   "start": 84.357,
+   "end": 86.473,
+   "text": "and push it to the queue."
+  },
+  {
+   "start": 88.749,
+   "end": 90.863,
+   "text": "Each answer is previewed, confirmed,"
+  },
+  {
+   "start": 90.863,
+   "end": 91.686,
+   "text": "and sent once."
+  },
+  {
+   "start": 92.006,
+   "end": 94.889,
+   "text": "If the network drops and the outcome is uncertain,"
+  },
+  {
+   "start": 94.889,
+   "end": 97.485,
+   "text": "resending stays blocked until you check DRES."
+  },
+  {
+   "start": 99.997,
+   "end": 104.57,
+   "text": "Offline, on 36 multi-event queries over 100 V3C videos,"
+  },
+  {
+   "start": 104.57,
+   "end": 107.148,
+   "text": "with identical candidate pools,"
+  },
+  {
+   "start": 107.468,
+   "end": 111.415,
+   "text": "GEMTRA solved 26. Independent matching solved 12."
+  },
+  {
+   "start": 113.454,
+   "end": 116.816,
+   "text": "Reply 404. Search, align, verify,"
+  },
+  {
+   "start": 116.816,
+   "end": 117.529,
+   "text": "submit."
+  }
+ ]
+}
