@@ -5,7 +5,7 @@ Video 2 phút cho **Reply 404 at VBS 2027: Interactive Video Retrieval with Mult
 ## Bản để xem
 
 - **Bản mới nhất: `output/874_MPV_ver10_khop-giong-7-cho.mp4`** (code `remotion/src_v2w/`). Các bản `ver1`…`ver10`, code của từng bản và khác biệt giữa chúng ở `output/VERSIONS.md`; xem tất cả bằng `output/viewer.html` (server tĩnh tại thư mục repo, ví dụ `python -m http.server 8791`, rồi mở `http://localhost:8791/output/viewer.html`).
-- Lưu ý: `output/874_MPV.mp4` hiện vẫn là bản v2b (sơ đồ ELK), chưa thay bằng ver10. Khi chốt bản nộp thì chép bản đã chọn đè lên tên này (v2b còn bản sao ở `output/archive/`).
+- `output/874_MPV.mp4` là **bản nộp BTC**, bản sao y hệt ver10 (v2b cũ ở `output/archive/`).
 - `output/874_MPV.mp4`: 1920×1080, 30 fps, H.264 + AAC stereo, đúng 120 s. Lời đọc tiếng Anh, phụ đề in sẵn trong hình, nhạc nền gốc và âm thanh giao diện.
 - `output/874_MPV.srt`: phụ đề rời.
 - `output/verification.json`: thông số kỹ thuật, loudness, các đoạn im lặng, SHA-256.

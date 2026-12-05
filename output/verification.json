@@ -1,7 +1,8 @@
 {
- "file": "874_MPV_v2c_midnight.mp4",
- "sha256": "7aa18f2b8c5bc3e72cc39da7f92e6f976a0b4a1205e94d51f0ec7b0f6389484c",
- "size_bytes": 16868519,
+ "file": "874_MPV.mp4",
+ "source": "874_MPV_ver10_khop-giong-7-cho.mp4 (ver10, remotion/src_v2w)",
+ "sha256": "6110444bc8499febb5dc4c832b87a3063b05a7e7b5a313efae60e41c0d796fba",
+ "size_bytes": 18176895,
  "probe": {
   "programs": [],
   "stream_groups": [],
@@ -26,7 +27,7 @@
   ],
   "format": {
    "duration": "120.000000",
-   "bit_rate": "1124567"
+   "bit_rate": "1211793"
   }
  },
  "integrated_lufs": -16.0,

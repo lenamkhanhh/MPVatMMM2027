@@ -15,6 +15,8 @@ Gọi theo tên `verN` khi cần sửa. Tất cả là 120 s, 1080p30, cùng l�
 | **ver9** | `874_MPV_ver9_relation-khop-giong.mp4` | `src_v2v/` | ver8, 4 thẻ BEFORE / OVERLAP / NEAR / OPTIONAL (GEMTRA, 1:03–1:07) sáng đúng lúc giọng đọc từng chữ (đo trong `audio_v2/gemtra_2.wav`: 1.10 / 1.56 / 2.26 / 3.36 s); trước đó mỗi thẻ trễ 0.5–0.7 s, sáng lệch một chữ. |
 | **ver10** | `874_MPV_ver10_khop-giong-7-cho.mp4` | `src_v2w/` (sửa bằng `tools/v2w_edits.py`) | ver9 + 7 chỗ hình vào đúng chữ đang đọc: Task (thẻ 2, 3 trên "then toward" / "then looking"), Why (dấu X trên "different", khung thứ tự sai trên "or"), GEMTRA (cạnh đỏ trên "rejects"), Inspector (chấm 0:30 / 1:03, L trên "12", R trên "to 1 minute 10", camera giữ lâu hơn rồi bấm đúng "push"), DRES (đứt mạng trên "drops", Uncertain trên "uncertain"). **Mới nhất.** |
 
-Không chọn (vẫn giữ để tra cứu): `874_MPV_v2c_midnight.mp4` (nền Midnight, Mona Sans), `874_MPV.mp4` (v2b, sơ đồ ELK vuông góc; bản sao ở `archive/`), `../legacy_v1/output/874_MPV_v1.mp4` (Manim).
+**Bản nộp:** `874_MPV.mp4` là bản sao y hệt ver10 (chép đè ngày 06/12/2026; SHA-256 trong `verification.json`).
+
+Không chọn (vẫn giữ để tra cứu): `874_MPV_v2c_midnight.mp4` (nền Midnight, Mona Sans), `archive/874_MPV_v2b_elk-orthogonal_mona.mp4` (v2b, sơ đồ ELK vuông góc), `../legacy_v1/output/874_MPV_v1.mp4` (Manim).
 
 Xem tất cả: chạy server `mpv-viewer` rồi mở `http://localhost:8791/output/viewer.html`.
