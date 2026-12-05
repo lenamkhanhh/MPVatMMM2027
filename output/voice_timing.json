@@ -1,0 +1,82 @@
+[
+  {
+    "id": "01",
+    "voice": "af_sarah",
+    "voice_duration": 5.525,
+    "scene_duration": 6,
+    "start": 0.0,
+    "speech_start": 0.3,
+    "speech_end": 5.825,
+    "speed": 1.0
+  },
+  {
+    "id": "02",
+    "voice": "af_sarah",
+    "voice_duration": 8.948,
+    "scene_duration": 12,
+    "start": 6.0,
+    "speech_start": 6.45,
+    "speech_end": 15.398,
+    "speed": 1.0
+  },
+  {
+    "id": "03",
+    "voice": "af_sarah",
+    "voice_duration": 10.847,
+    "scene_duration": 14,
+    "start": 18.0,
+    "speech_start": 18.45,
+    "speech_end": 29.297,
+    "speed": 1.0
+  },
+  {
+    "id": "04",
+    "voice": "af_sarah",
+    "voice_duration": 15.812,
+    "scene_duration": 17,
+    "start": 32.0,
+    "speech_start": 32.45,
+    "speech_end": 48.262,
+    "speed": 1.0
+  },
+  {
+    "id": "05",
+    "voice": "af_sarah",
+    "voice_duration": 19.521,
+    "scene_duration": 25,
+    "start": 49.0,
+    "speech_start": 49.45,
+    "speech_end": 68.971,
+    "speed": 1.0
+  },
+  {
+    "id": "06",
+    "voice": "af_sarah",
+    "voice_duration": 16.874,
+    "scene_duration": 25,
+    "start": 74.0,
+    "speech_start": 74.45,
+    "speech_end": 91.324,
+    "speed": 1.0
+  },
+  {
+    "id": "07",
+    "voice": "af_sarah",
+    "voice_duration": 12.798,
+    "scene_duration": 15,
+    "start": 99.0,
+    "speech_start": 99.45,
+    "speech_end": 112.248,
+    "speed": 1.0
+  },
+  {
+    "id": "08",
+    "voice": "af_sarah",
+    "voice_duration": 4.02,
+    "scene_duration": 6,
+    "start": 114.0,
+    "speech_start": 114.45,
+    "speech_end": 118.47,
+    "speed": 1.0
+  }
+]

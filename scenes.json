@@ -1,0 +1,74 @@
+[
+  {
+    "id": "01",
+    "class": "Opening",
+    "duration": 6,
+    "title": "Reply 404",
+    "text": "Reply 404. Interactive video retrieval with multi-event temporal alignment.",
+    "speech": "Reply four oh four. Interactive video retrieval with multi event temporal alignment.",
+    "source": "Camera-ready v115, p.1: title and author"
+  },
+  {
+    "id": "02",
+    "class": "Task",
+    "duration": 12,
+    "title": "Find a sequence, not just a frame",
+    "text": "A video search task can describe several events. Under time pressure, you must find candidates, verify what happens, and select the answer interval.",
+    "speech": "A video search task can describe several events. Under time pressure, you must find candidates, verify what happens, and select the answer interval.",
+    "source": "Camera-ready v115, pp.1–2: task and three workflow problems"
+  },
+  {
+    "id": "03",
+    "class": "Candidates",
+    "duration": 14,
+    "title": "Three clues. One video.",
+    "text": "Consider driving along a palm-lined boulevard, approaching church spires, then looking through a car window. Searching separately can return different videos, or the wrong event order.",
+    "speech": "Consider driving along a palm lined boulevard, approaching church spires, then looking through a car window. Searching separately can return different videos, or the wrong event order.",
+    "source": "Camera-ready v115, p.1: illustrative query; schematic candidates, not measured results"
+  },
+  {
+    "id": "04",
+    "class": "Channels",
+    "duration": 17,
+    "title": "Search the content",
+    "text": "Reply 404 combines visual search, on-screen text, speech transcripts, and object filters. Visual embeddings use FAISS; text uses Elasticsearch; object counts use SQLite. A shared frame identifier connects their results.",
+    "speech": "Reply four oh four combines visual search, on screen text, speech transcripts, and object filters. Visual embeddings use face; text uses elastic search; object counts use S Q Lite. A shared frame identifier connects their results.",
+    "source": "Camera-ready v115, pp.2–3, Table 1 and Fig.1"
+  },
+  {
+    "id": "05",
+    "class": "Alignment",
+    "duration": 25,
+    "title": "GEMTRA links the evidence",
+    "text": "GEMTRA selects event candidates inside the same video and checks the required temporal relations. For this ordered query, every event must follow the previous one. Invalid combinations are rejected. The remaining sequences are ranked together. Other queries can specify overlap, proximity, or an optional event.",
+    "speech": "Gem tra selects event candidates inside the same video and checks the required temporal relations. For this ordered query, every event must follow the previous one. Invalid combinations are rejected. The remaining sequences are ranked together. Other queries can specify overlap, proximity, or an optional event.",
+    "source": "Camera-ready v115, pp.3–4, Eq.2–3. Schematic illustrative times; no optimality guarantee for beam search."
+  },
+  {
+    "id": "06",
+    "class": "Inspection",
+    "duration": 25,
+    "title": "Verify. Mark. Submit.",
+    "text": "The Video Inspector brings the sequence into a frame-stepping player. Check each event, mark the start and end, and queue the answer. The DRES client previews the submission and asks for confirmation. If the submission outcome is uncertain, resending stays blocked until you check DRES.",
+    "speech": "The Video Inspector brings the sequence into a frame stepping player. Check each event, mark the start and end, and queue the answer. The dress client previews the submission and asks for confirmation. If the submission outcome is uncertain, resending stays blocked until you check dress.",
+    "source": "Camera-ready v115, pp.4–6, Fig.3. Actual paper UI still with animated callouts; DRES flow is schematic, not live recording."
+  },
+  {
+    "id": "07",
+    "class": "Results",
+    "duration": 15,
+    "title": "Measured offline",
+    "text": "On thirty-six author-written multi-event queries over one hundred V3C1 videos, GEMTRA solved twenty-six, compared with twelve for independent matching. Both used the same candidate pools.",
+    "speech": "On thirty six author written multi event queries over one hundred V three C one videos, Gem tra solved twenty six, compared with twelve for independent matching. Both used the same candidate pools.",
+    "source": "Camera-ready v115, p.6, Table 2. GEMTRA beam64; correct top video, event times ±2s, valid relations, absent optional events empty."
+  },
+  {
+    "id": "08",
+    "class": "Closing",
+    "duration": 6,
+    "title": "Search → align → verify",
+    "text": "Reply 404. Search, align, verify, and submit.",
+    "speech": "Reply four oh four. Search, align, verify, and submit.",
+    "source": "Camera-ready v115, p.6, Conclusion"
+  }
+]

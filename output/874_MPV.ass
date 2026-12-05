@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,38,&H00F5F4F1,&H00F5F4F1,&H00101820,&H80101820,0,0,0,0,100,100,0,0,1,2,0,2,110,110,42,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:05.83,Default,,0,0,0,,Reply 404. Interactive video retrieval with multi-event temporal alignment.
+Dialogue: 0,0:00:06.45,0:00:09.79,Default,,0,0,0,,A video search task can describe several events.
+Dialogue: 0,0:00:09.79,0:00:12.59,Default,,0,0,0,,Under time pressure, you must find candidates, verify
+Dialogue: 0,0:00:12.59,0:00:15.40,Default,,0,0,0,,what happens, and select the answer interval.
+Dialogue: 0,0:00:18.45,0:00:21.91,Default,,0,0,0,,Consider driving along a palm-lined boulevard, approaching church
+Dialogue: 0,0:00:21.91,0:00:25.21,Default,,0,0,0,,spires, then looking through a car window.
+Dialogue: 0,0:00:25.21,0:00:28.07,Default,,0,0,0,,Searching separately can return different videos, or the
+Dialogue: 0,0:00:28.07,0:00:29.30,Default,,0,0,0,,wrong event order.
+Dialogue: 0,0:00:32.45,0:00:36.43,Default,,0,0,0,,Reply 404 combines visual search, on-screen text, speech
+Dialogue: 0,0:00:36.43,0:00:38.99,Default,,0,0,0,,transcripts, and object filters.
+Dialogue: 0,0:00:38.99,0:00:40.95,Default,,0,0,0,,Visual embeddings use FAISS;
+Dialogue: 0,0:00:40.95,0:00:45.39,Default,,0,0,0,,text uses Elasticsearch; object counts use SQLite.
+Dialogue: 0,0:00:45.39,0:00:48.26,Default,,0,0,0,,A shared frame identifier connects their results.
+Dialogue: 0,0:00:49.45,0:00:52.45,Default,,0,0,0,,GEMTRA selects event candidates inside the same video
+Dialogue: 0,0:00:52.45,0:00:55.63,Default,,0,0,0,,and checks the required temporal relations.
+Dialogue: 0,0:00:55.63,0:00:57.93,Default,,0,0,0,,For this ordered query, every event must follow
+Dialogue: 0,0:00:57.93,0:01:02.11,Default,,0,0,0,,the previous one. Invalid combinations are rejected.
+Dialogue: 0,0:01:02.11,0:01:04.73,Default,,0,0,0,,The remaining sequences are ranked together.
+Dialogue: 0,0:01:04.73,0:01:08.97,Default,,0,0,0,,Other queries can specify overlap, proximity, or an optional event.
+Dialogue: 0,0:01:14.45,0:01:16.99,Default,,0,0,0,,The Video Inspector brings the sequence into a
+Dialogue: 0,0:01:16.99,0:01:20.17,Default,,0,0,0,,frame-stepping player. Check each event, mark the start
+Dialogue: 0,0:01:20.17,0:01:22.59,Default,,0,0,0,,and end, and queue the answer.
+Dialogue: 0,0:01:22.59,0:01:24.81,Default,,0,0,0,,The DRES client previews the submission and asks
+Dialogue: 0,0:01:24.81,0:01:28.75,Default,,0,0,0,,for confirmation. If the submission outcome is uncertain,
+Dialogue: 0,0:01:28.75,0:01:31.32,Default,,0,0,0,,resending stays blocked until you check DRES.
+Dialogue: 0,0:01:39.45,0:01:42.77,Default,,0,0,0,,On thirty-six author-written multi-event queries over one hundred
+Dialogue: 0,0:01:42.77,0:01:47.77,Default,,0,0,0,,V3C1 videos, GEMTRA solved twenty-six, compared with twelve
+Dialogue: 0,0:01:47.77,0:01:52.25,Default,,0,0,0,,for independent matching. Both used the same candidate pools.
+Dialogue: 0,0:01:54.45,0:01:58.47,Default,,0,0,0,,Reply 404. Search, align, verify, and submit.

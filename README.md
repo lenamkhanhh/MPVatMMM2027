@@ -1,70 +1,51 @@
-# MPV — Reply 404 at VBS 2027 (MMM 2027)
+# Reply 404 — MPV at MMM 2027
 
-Source pack cho video MPV (multimedia presentation video) 2 phút của paper **"Reply 404 at VBS 2027: Interactive Video Retrieval with Multi-Event Temporal Alignment"** (paper 874, tác giả duy nhất Nam-Khanh Le, HCMUS).
+Video 2 phút cho **Reply 404 at VBS 2027: Interactive Video Retrieval with Multi-Event Temporal Alignment**, paper 874, tác giả **Nam-Khanh Le**, University of Science, VNU-HCM.
 
-**Repo:** https://github.com/lenamkhanhh/MPVatMMM2027 (đã tạo; 4 file trong thư mục này đã push).
+## Bản để xem
 
-## Yêu cầu MPV (BTC MMM 2027, mail 05/12/2026 + hướng dẫn)
+- `output/874_MPV.mp4`: bản có lời đọc tiếng Anh, phụ đề gắn trong hình và âm thanh chuyển cảnh nhẹ.
+- `output/874_MPV.srt`: phụ đề rời; `output/verification.json`: kết quả kiểm tra kỹ thuật.
+- `output/contact_sheet.jpg`: ảnh các cảnh để rà nhanh; nghe và xem MP4 để duyệt cuối.
 
-### Yêu cầu chính thức của BTC
+**Đã chọn và chạy:** Manim CE 0.22.1, 1920×1080, 30 fps; FFmpeg H.264 + AAC; Kokoro local `af_sarah`, tốc độ 1.0. Giọng tổng hợp có sẵn, không clone giọng người. Không dùng API trả phí hoặc nhạc của bên thứ ba. Ảnh UI là ảnh thật từ paper với callout động, **không phải quay thao tác live**. DRES được diễn giải bằng animation.
 
-- Video **2–3 phút**, tóm tắt đóng góp của paper bằng hình ảnh, âm thanh, animation và/hoặc chữ trên màn hình. **Không phải bản thu của một bài oral.**
-- Người trình bày trực tuyến: MPV **thay cho bài oral chuẩn**; chiếu trên màn LED, phát on-demand, lưu archive. Có giải **Best MPV Award** do người dự hội nghị bình chọn.
-- **Hạn nộp: 18/12/2026, 23:59 AoE = 18:59 thứ Bảy 19/12/2026 giờ VN.**
-- Nộp: Option A upload trực tiếp qua form Google, hoặc Option B gửi link download; giữ link tới hết hội nghị.
-- Hướng dẫn: https://mmm2027.org/mpv.html (mirror đọc được: https://mmm2027.net/mpv.html)
+## Nguồn và giới hạn
 
-### Thông số đề xuất (không phải điều kiện bắt buộc tuyệt đối)
+Nguồn khoa học: camera-ready **v115**, 8 trang vật lý gồm 6 trang nội dung + 2 trang tài liệu tham khảo. Không sửa paper, code retrieval hoặc chạy thêm benchmark.
 
-- Định dạng đề xuất: **MP4 (H.264 + AAC), 1920×1080 được ưu tiên.** Tên file gợi ý: **`874_MPV.mp4`**.
-- **Mục tiêu sản xuất của chúng ta: 120 giây** (vì BTC yêu cầu video 2 phút).
+Biểu đồ chỉ có **26/36 GEMTRA beam 64** và **12/36 independent matching**, cùng candidate pools, 36 câu hỏi đa sự kiện do tác giả viết trên 100 video V3C1. Đây là đánh giá offline, không phải kết quả cuộc thi VBS. Timeline boulevard/spires/window là ví dụ minh họa với thời gian giả định, tách khỏi ảnh Inspector V3C_00772.
 
-### Chưa có trên trang hướng dẫn — chưa xác minh được
+## File chính
 
-Giới hạn dung lượng file, yêu cầu captions, quy định nhạc bản quyền, quy định nội dung AI. Cách làm an toàn: nhạc miễn phí bản quyền hoặc không nhạc, tự thu voiceover, thêm captions/on-screen text vì video chiếu trên LED và có người xem không tiếng.
-
-### Đề xuất biên tập của chúng ta (không phải yêu cầu của BTC)
-
-Video là bản tóm tắt đóng góp dạng animation: kể câu chuyện paper bằng hình vẽ động + lời thoại + chữ màn hình, kết hợp footage giao diện thật ở Scene 6 (Video Inspector + DRES) để cho thấy workflow kiểm tra → đánh dấu → gửi. **Không đồng nhất "quay demo có biên tập" với "ghi lại một bài oral".** Độ dài footage thật là quyết định biên tập có lý do, không phải giới hạn của BTC.
-
-## Các file trong repo này
-
-| File | Nội dung |
+| File | Vai trò |
 |---|---|
-| `REPORT.md` | Báo cáo nguồn đầy đủ: yêu cầu MPV, animation, audio/TTS, Facebook groups, ví dụ video abstract, workflow, cấu trúc 2 phút, bảng claim → nguồn, checklist tài sản, kế hoạch cảnh thử, câu hỏi còn mở, tóm tắt thay đổi |
-| `storyboard-template.md` | Storyboard 8 scene khớp kịch bản (thời gian, lời thoại đầy đủ, hình ảnh, chữ màn hình, tài sản + nguồn, công cụ, trạng thái) |
-| `script-template.md` | Kịch bản voiceover hoàn chỉnh **247 từ (đã đếm bằng script), 120,0 giây** — kèm bản SSML (Chirp 3: HD) và bản ElevenLabs, cùng nội dung với bản đọc thường |
+| `scenes.json` | Nguồn chung cho lời thoại, cách phát âm, thời lượng và claim → nguồn |
+| `script-template.md` | Kịch bản đang dùng, 210 từ; thời lượng đo trực tiếp |
+| `storyboard-template.md` | 8 cảnh, nội dung và nguồn hình |
+| `mpv_scenes.py` | Animation Manim |
+| `prepare_assets.py` | Trích hình paper và tải model TTS |
+| `make_voice.py` | Tạo giọng đọc tự nhiên và master audio 120s |
+| `align_captions.py` | Căn chữ canonical theo word timestamps, dùng Whisper local |
+| `build_video.py` | Nối cảnh, gắn phụ đề, chuẩn hóa âm lượng, kiểm tra video |
+| `REPORT.md` | Báo cáo sản xuất, nguồn và kiểm tra |
+| `production_plan.md` | Quyết định thiết kế |
 
-## Workflow (tóm tắt)
+## Dựng lại trên máy này
 
-1. **Kịch bản cuối đã có** trong `script-template.md` (247 từ, bám paper; không còn placeholder số liệu).
-2. **Chốt voiceover:** tự thu giọng mình trước; fallback TTS theo `REPORT.md` §3 — bắt buộc audition cùng đoạn có "Reply 404", "GEMTRA", "DRES" và con số chính trước khi chốt.
-3. **Cảnh thử 10–15 giây:** dựng thử một đoạn rút gọn của Scene 5 (GEMTRA) bằng một công cụ ứng viên (Manim / Motion Canvas / Remotion), đánh giá độ rõ, khả năng sửa, chất lượng chữ/hình, đồng bộ lời và công sức thực tế — rồi **chốt 1 công cụ dựng chính + 1 phương án dự phòng**. Chưa có render thử thì chưa kết luận công cụ nào tốt nhất.
-4. **Dựng các scene** bằng công cụ đã chốt; quay footage giao diện thật (Scene 6) bằng OBS Studio.
-5. **Lắp ráp** bằng DaVinci Resolve Free, xuất `874_MPV.mp4` (1920×1080, H.264 + AAC), kiểm tra bằng `ffprobe`, xem lại 1 lần không tiếng.
-6. **Nộp** qua form BTC trước 18:59 thứ Bảy 19/12/2026. Nên xong bản nháp trước 14/12 (tuần phỏng vấn lab 15–19/12 trùng hạn).
+Chạy tại thư mục repo; Python môi trường riêng ở `../../.venv-mpv/Scripts/python.exe`. FFmpeg/ffprobe cần có trong PATH; font Segoe UI có trên Windows. Không cần LaTeX.
 
-Chi tiết đầy đủ, bảng so sánh và link từng repo/công cụ: xem `REPORT.md`.
+```powershell
+../../.venv-mpv/Scripts/python.exe prepare_assets.py
+../../.venv-mpv/Scripts/python.exe make_voice.py
+../../.venv-mpv/Scripts/python.exe align_captions.py
+../../.venv-mpv/Scripts/python.exe -m manim --renderer=cairo -r 1920,1080 --fps 30 --disable_caching --progress_bar none mpv_scenes.py Opening Task Candidates Channels Alignment Inspection Results Closing
+../../.venv-mpv/Scripts/python.exe build_video.py
+../../.venv-mpv/Scripts/python.exe sync_docs.py
+```
 
-## Số liệu đã đồng bộ (lấy từ paper, xem bảng claim → nguồn trong `REPORT.md` §9)
+`requirements.lock.txt` ghi phiên bản đã dùng. Nếu đổi lời thoại phải xóa riêng WAV cache của cảnh đó rồi tạo lại; không thay seed/data/hyperparameter của hệ thống. `prepare_assets.py` cần paper/source ZIP gốc ở thư mục deliverables lân cận; các asset đã trích có sẵn trong repo local.
 
-- Đánh giá: **36 multi-event queries / 100 video V3C1**; GEMTRA beam 64 giải được **26/36**, so với **12/36** khi matching từng event độc lập; ordered queries: chronological DP **13/16** vs 7.
-- Tập phát triển: **1.487 video** (AI Challenge HCMC 2026) — không phải tập đánh giá VBS.
-- Task VBS: **3–5 phút** mỗi task. Thi live VBS 05/01/2027.
-- **Không dùng:** con số 533.286 keyframe (không có trong camera-ready v115); mAP/recall@5/accuracy chung; kết quả thi VBS (chưa diễn ra).
+## Nộp
 
-## Trạng thái
-
-- [x] Đọc paper camera-ready cuối (v115) và viết kịch bản 247 từ bám paper
-- [x] Storyboard 8 scene khớp kịch bản và timing
-- [x] Repo GitHub đã tạo, 4 file đã push
-- [ ] Chốt voiceover (tự thu / TTS nào) — cần audition
-- [ ] Dựng cảnh thử GEMTRA 10–15 giây → chốt công cụ chính + dự phòng
-- [ ] Render các scene animation
-- [ ] Quay footage giao diện thật (Scene 6, OBS)
-- [ ] Lắp ráp + xuất `874_MPV.mp4`
-- [ ] Kiểm tra `ffprobe` + xem lại không tiếng
-- [ ] Xác nhận link paper/code công khai cho end card (xem `REPORT.md` §10)
-- [ ] Nộp qua form BTC trước 18:59 thứ Bảy 19/12/2026
-
-*Thư mục này chỉ chứa tài liệu nghiên cứu và kế hoạch. Chưa tạo video, chưa cài skill, chưa mua dịch vụ, chưa gửi mail hay nộp form.*
+Hướng dẫn BTC: https://mmm2027.net/mpv.html. Mục tiêu 2 phút HD, MP4 H.264 + AAC; tên `874_MPV.mp4`. Hạn 18/12/2026 23:59 AoE = **19/12/2026 18:59 giờ Việt Nam**. Phụ đề và bố cục là quyết định biên tập, không khẳng định BTC bắt buộc. Trạng thái: **bản để tác giả review; source, video, phụ đề, audio stems và bằng chứng kiểm tra được đưa vào GitHub theo yêu cầu tác giả. Chưa nộp/email BTC**. Model weights và render cache không đưa vào Git; tải lại bằng script và đối chiếu manifest.

@@ -1,0 +1,57 @@
+[
+  {
+    "frame": "final",
+    "text": [
+      {
+        "text": "Reply404",
+        "bounds": [
+          -1.544628925,
+          1.31640625,
+          2.344628925,
+          2.18359375
+        ],
+        "inside": true
+      },
+      {
+        "text": "Interactivevideoretrievalwithmulti-eventtemporalalignment",
+        "bounds": [
+          -3.2294433750000007,
+          -0.2563476250000001,
+          4.629443375,
+          1.0563476250000001
+        ],
+        "inside": true
+      },
+      {
+        "text": "Nam-KhanhLe",
+        "bounds": [
+          -1.25219725,
+          -1.316191395,
+          1.25219725,
+          -1.023808605
+        ],
+        "inside": true
+      },
+      {
+        "text": "UniversityofScience,VNU-HCM",
+        "bounds": [
+          -2.250097675,
+          -1.857519525,
+          2.250097675,
+          -1.5424804749999999
+        ],
+        "inside": true
+      },
+      {
+        "text": "MMM2027\u00b7VIDEOBROWSERSHOWDOWN\u00b7PAPER874",
+        "bounds": [
+          -3.6372558750000006,
+          -2.6505859299999996,
+          3.6372558750000006,
+          -2.44941407
+        ],
+        "inside": true
+      }
+    ]
+  }
+]

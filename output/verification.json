@@ -1,0 +1,59 @@
+{
+  "duration_seconds": 120.0,
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "nb_frames": "3600"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 1
+  },
+  "size_bytes": 5219731,
+  "sha256": "25b2cf4d584b45c6132dc88e36e8873d739f8b4675f8744f45c744b4cbec8462",
+  "scene_durations": [
+    {
+      "scene": "Opening",
+      "duration": 5.966667
+    },
+    {
+      "scene": "Task",
+      "duration": 11.999349
+    },
+    {
+      "scene": "Candidates",
+      "duration": 14.0
+    },
+    {
+      "scene": "Channels",
+      "duration": 17.0
+    },
+    {
+      "scene": "Alignment",
+      "duration": 24.966016
+    },
+    {
+      "scene": "Inspection",
+      "duration": 25.0
+    },
+    {
+      "scene": "Results",
+      "duration": 15.0
+    },
+    {
+      "scene": "Closing",
+      "duration": 5.966667
+    }
+  ],
+  "decode_errors": 0,
+  "text_bounds_failures": [],
+  "loudness_lufs": -17.0,
+  "true_peak_dbtp": -1.48,
+  "narration": "Local Kokoro af_sarah synthetic English voice; natural speed 1.0",
+  "captions": "Canonical script aligned with local Whisper base.en word timestamps; interpolation for pronunciation variants",
+  "scope": "Offline 36 author-written queries / 100 V3C1 videos. UI still, not live footage. No new evaluation."
+}

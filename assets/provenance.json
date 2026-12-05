@@ -1,0 +1,31 @@
+{
+  "source_commit": "882720bc2e4e3d47e79ef39f8f4585612c19843d",
+  "paper": "D:\\Code\\Code\\AIO\\Code\\HCMAIC\\_deliverables\\VBS2027_Reply404_Paper\\FINAL_VBS2027_v115_20261031\\Reply404_VBS2027_FINAL.pdf",
+  "paper_sha256": "fd9ea963fc93e548de7b874f1b3c055571e12577c50317628d63853a23717354",
+  "assets": [
+    {
+      "file": "assets/gallery.png",
+      "source": "figures/vbs_ui_figs_v12/fig2_gallery_v12.pdf",
+      "type": "actual interface figure from accepted paper, animated still, not screen recording",
+      "sha256": "fada73755bc503b1a0c313d0e582a5865fae1a53154a79b4fc9cb95978c327c5"
+    },
+    {
+      "file": "assets/inspector.png",
+      "source": "figures/vbs_ui_figs_v19/fig3_inspector_v19.pdf",
+      "type": "actual interface figure from accepted paper, animated still, not screen recording",
+      "sha256": "6cf1c012bccb75df2b09b3759de3f3f8836f33af59526946eea6292c72f7ef6d"
+    },
+    {
+      "file": "assets/logo.png",
+      "source": "D:\\Code\\Code\\AIO\\Code\\HCMAIC\\_deliverables\\Reply404_Logo_VBS2027\\Reply404_VBS2027_logo_256x256.png",
+      "type": "author-approved team logo",
+      "sha256": "e00277acf9ad0630995170d3b8820d14fa82c7bcb99025f4d6cb464e3de990c5"
+    },
+    {
+      "file": "assets/inspector_full.jpg",
+      "source": "D:\\Code\\Code\\AIO\\Code\\HCMAIC\\_deliverables\\VBS2027_Reply404_Paper\\figures\\vbs_ui_figs_v19\\fig3_full_600dpi_q95.jpg",
+      "type": "full-resolution original underlying paper Fig.3; actual interface still, not live recording",
+      "sha256": "aadfe1e9a7a129e9ad7308727dbd20d42dc223b79e09f00ad92959a275e60263"
+    }
+  ]
+}

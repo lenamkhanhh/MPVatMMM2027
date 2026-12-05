@@ -1,0 +1,107 @@
+[
+  {
+    "frame": "final",
+    "text": [
+      {
+        "text": "REPLY404/MMM2027",
+        "bounds": [
+          -7.1425293000000005,
+          3.776484375,
+          -4.2574707,
+          3.983515625
+        ],
+        "inside": true
+      },
+      {
+        "text": "07/08",
+        "bounds": [
+          6.2736084000000005,
+          3.776484375,
+          7.0263916,
+          3.983515625
+        ],
+        "inside": true
+      },
+      {
+        "text": "Measuredoffline",
+        "bounds": [
+          -2.30668945,
+          2.636796875,
+          2.30668945,
+          3.1032031250000003
+        ],
+        "inside": true
+      },
+      {
+        "text": "36author-writtenmulti-eventqueries\u00b7100V3C1videos",
+        "bounds": [
+          -3.5839111500000005,
+          2.07859375,
+          3.5839111500000005,
+          2.3614062500000004
+        ],
+        "inside": true
+      },
+      {
+        "text": "GEMTRA",
+        "bounds": [
+          -3.5388916,
+          -2.210624995,
+          -2.0611083999999997,
+          -1.9293750049999998
+        ],
+        "inside": true
+      },
+      {
+        "text": "Independentmatching",
+        "bounds": [
+          0.8804931749999998,
+          -2.259746075,
+          4.719506825,
+          -1.8802539249999999
+        ],
+        "inside": true
+      },
+      {
+        "text": "26",
+        "bounds": [
+          -3.242358375,
+          1.0626280194444446,
+          -2.357641625,
+          1.6862608694444445
+        ],
+        "inside": true
+      },
+      {
+        "text": "12",
+        "bounds": [
+          2.4341796749999998,
+          -0.34153645833333324,
+          3.165820325,
+          0.2748697916666668
+        ],
+        "inside": true
+      },
+      {
+        "text": "Solvedqueriesoutof36\u00b7identicalcandidatepools",
+        "bounds": [
+          -3.57856445,
+          -2.806640625,
+          3.57856445,
+          -2.493359375
+        ],
+        "inside": true
+      },
+      {
+        "text": "Table2\u00b7beam64\u00b7correcttopvideo,eventtimes\u00b12s,validrelations,optionalhandling",
+        "bounds": [
+          -4.521533225000001,
+          -3.165234375,
+          4.521533225000001,
+          -2.934765625
+        ],
+        "inside": true
+      }
+    ]
+  }
+]

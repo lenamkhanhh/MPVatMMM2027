@@ -1,0 +1,17 @@
+models/*
+!models/manifest.json
+media/
+output/*
+!output/874_MPV.mp4
+!output/874_MPV.srt
+!output/874_MPV.ass
+!output/contact_sheet.jpg
+!output/verification.json
+!output/voice_timing.json
+!output/caption_alignment.json
+!output/layout/
+!output/review_frames/
+audio/*
+!audio/*.wav
+__pycache__/
+.env

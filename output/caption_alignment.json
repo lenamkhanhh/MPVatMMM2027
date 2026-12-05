@@ -1,0 +1,58 @@
+[
+  {
+    "scene": "01",
+    "matching_ratio": 0.842,
+    "recognized": "Reply 404. Interactive video retrieval with multi -event temporal alignment.",
+    "canonical": "Reply 404. Interactive video retrieval with multi-event temporal alignment.",
+    "method": "Whisper base.en word timestamps; matched canonical words; interpolation only for pronunciation variants"
+  },
+  {
+    "scene": "02",
+    "matching_ratio": 1.0,
+    "recognized": "A video search task can describe several events. Under time pressure, you must find candidates, verify what happens, and select the answer interval.",
+    "canonical": "A video search task can describe several events. Under time pressure, you must find candidates, verify what happens, and select the answer interval.",
+    "method": "Whisper base.en word timestamps; matched canonical words; interpolation only for pronunciation variants"
+  },
+  {
+    "scene": "03",
+    "matching_ratio": 0.943,
+    "recognized": "Consider driving along a palm -lined boulevard, approaching church spires, then looking through a car window. Searching separately can return different videos or the wrong event order.",
+    "canonical": "Consider driving along a palm-lined boulevard, approaching church spires, then looking through a car window. Searching separately can return different videos, or the wrong event order.",
+    "method": "Whisper base.en word timestamps; matched canonical words; interpolation only for pronunciation variants"
+  },
+  {
+    "scene": "04",
+    "matching_ratio": 0.871,
+    "recognized": "Reply 404 combines visual search, on -screen text, speech transcripts, and object filters. Visual embeddings use face, text uses elastic search, object counts use SQLite. A shared frame identifier connects their results.",
+    "canonical": "Reply 404 combines visual search, on-screen text, speech transcripts, and object filters. Visual embeddings use FAISS; text uses Elasticsearch; object counts use SQLite. A shared frame identifier connects their results.",
+    "method": "Whisper base.en word timestamps; matched canonical words; interpolation only for pronunciation variants"
+  },
+  {
+    "scene": "05",
+    "matching_ratio": 0.967,
+    "recognized": "Gemtra selects event candidates inside the same video and checks the required temporal relations. For this ordered query, every event must follow the previous one. In valid combinations are rejected. The remaining sequences are ranked together. Other queries can specify overlap, proximity, or an optional event.",
+    "canonical": "GEMTRA selects event candidates inside the same video and checks the required temporal relations. For this ordered query, every event must follow the previous one. Invalid combinations are rejected. The remaining sequences are ranked together. Other queries can specify overlap, proximity, or an optional event.",
+    "method": "Whisper base.en word timestamps; matched canonical words; interpolation only for pronunciation variants"
+  },
+  {
+    "scene": "06",
+    "matching_ratio": 0.901,
+    "recognized": "The video inspector brings the sequence into a frame -stepping player. Check each event, mark the start and end, and cue the answer. The dress client previews the submission and asks for confirmation. If the submission outcome is uncertain, resending stays blocked until you check dress.",
+    "canonical": "The Video Inspector brings the sequence into a frame-stepping player. Check each event, mark the start and end, and queue the answer. The DRES client previews the submission and asks for confirmation. If the submission outcome is uncertain, resending stays blocked until you check DRES.",
+    "method": "Whisper base.en word timestamps; matched canonical words; interpolation only for pronunciation variants"
+  },
+  {
+    "scene": "07",
+    "matching_ratio": 0.706,
+    "recognized": "On 36th author written multi -event queries over 100 V3C1 videos, Gemtra solved 26, compared with 12 for independent matching. Both used the same candidate pools.",
+    "canonical": "On thirty-six author-written multi-event queries over one hundred V3C1 videos, GEMTRA solved twenty-six, compared with twelve for independent matching. Both used the same candidate pools.",
+    "method": "Whisper base.en word timestamps; matched canonical words; interpolation only for pronunciation variants"
+  },
+  {
+    "scene": "08",
+    "matching_ratio": 1.0,
+    "recognized": "Reply 404. Search, align, verify, and submit.",
+    "canonical": "Reply 404. Search, align, verify, and submit.",
+    "method": "Whisper base.en word timestamps; matched canonical words; interpolation only for pronunciation variants"
+  }
+]
