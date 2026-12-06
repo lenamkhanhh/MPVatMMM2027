@@ -1,8 +1,8 @@
 {
  "file": "874_MPV.mp4",
- "source": "874_MPV_ver10_khop-giong-7-cho.mp4 (ver10, remotion/src_v2w)",
- "sha256": "6110444bc8499febb5dc4c832b87a3063b05a7e7b5a313efae60e41c0d796fba",
- "size_bytes": 18176895,
+ "source": "874_MPV_ver15_never-not-found.mp4 (ver15, remotion/src_v3b)",
+ "sha256": "74692426c5deb1b3c225c21906ed6920955e68e9ca7115d1175c97722868f4fd",
+ "size_bytes": 18258819,
  "probe": {
   "programs": [],
   "stream_groups": [],
@@ -27,7 +27,7 @@
   ],
   "format": {
    "duration": "120.000000",
-   "bit_rate": "1211793"
+   "bit_rate": "1217254"
   }
  },
  "integrated_lufs": -16.0,

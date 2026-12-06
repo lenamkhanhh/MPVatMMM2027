@@ -1,0 +1,155 @@
+1
+00:00:00,902 --> 00:00:04,311
+A live search competition. Three to five minutes per task.
+
+2
+00:00:04,631 --> 00:00:06,871
+And a task that describes not one moment,
+
+3
+00:00:06,871 --> 00:00:07,965
+but a chain of them.
+
+4
+00:00:10,004 --> 00:00:12,174
+Driving down a palm-lined boulevard,
+
+5
+00:00:12,174 --> 00:00:14,224
+then toward distant church spires,
+
+6
+00:00:14,224 --> 00:00:16,334
+then looking out of the car window.
+
+7
+00:00:16,654 --> 00:00:19,973
+At the Video Browser Showdown, you must find that chain,
+
+8
+00:00:19,973 --> 00:00:21,929
+check it, mark its start and end,
+
+9
+00:00:21,929 --> 00:00:23,055
+and submit in time.
+
+10
+00:00:24,901 --> 00:00:26,881
+If you search for each event alone,
+
+11
+00:00:26,881 --> 00:00:29,371
+the best matches come from different videos,
+
+12
+00:00:29,371 --> 00:00:30,616
+or in the wrong order.
+
+13
+00:00:32,892 --> 00:00:36,886
+Reply 404 splits every video into keyframes and indexes
+
+14
+00:00:36,886 --> 00:00:37,975
+them four ways.
+
+15
+00:00:38,295 --> 00:00:42,172
+Visual embeddings go to FAISS. On-screen text and speech
+
+16
+00:00:42,172 --> 00:00:45,495
+go to Elasticsearch. Object counts go to SQLite.
+
+17
+00:00:45,815 --> 00:00:49,378
+One shared frame ID joins them, and the channel scores are
+
+18
+00:00:49,378 --> 00:00:49,746
+fused.
+
+19
+00:00:52,022 --> 00:00:54,149
+GEMTRA scores all events together,
+
+20
+00:00:54,149 --> 00:00:55,213
+inside one video.
+
+21
+00:00:55,533 --> 00:00:58,771
+It adds one event at a time, rejects any choice that
+
+22
+00:00:58,771 --> 00:01:01,947
+breaks a required relation, and keeps only the best
+
+23
+00:01:01,947 --> 00:01:03,068
+partial sequences.
+
+24
+00:01:03,388 --> 00:01:05,449
+Relations can be before, overlap,
+
+25
+00:01:05,449 --> 00:01:08,323
+near, or an optional event that may be absent.
+
+26
+00:01:08,643 --> 00:01:11,127
+For our query, the correct video ranks first.
+
+27
+00:01:14,048 --> 00:01:16,532
+The Video Inspector opens that sequence in a
+
+28
+00:01:16,532 --> 00:01:17,774
+frame-stepping player.
+
+29
+00:01:18,094 --> 00:01:21,479
+Check the events at 0:16, 0:30 and 1:03,
+
+30
+00:01:21,479 --> 00:01:24,357
+mark the answer from 0:12 to 1:10,
+
+31
+00:01:24,357 --> 00:01:26,473
+and push it to the queue.
+
+32
+00:01:28,749 --> 00:01:30,863
+Each answer is previewed, confirmed,
+
+33
+00:01:30,863 --> 00:01:31,686
+and sent once.
+
+34
+00:01:32,006 --> 00:01:34,889
+If the network drops and the outcome is uncertain,
+
+35
+00:01:34,889 --> 00:01:37,485
+resending stays blocked until you check DRES.
+
+36
+00:01:39,997 --> 00:01:44,570
+Offline, on 36 multi-event queries over 100 V3C videos,
+
+37
+00:01:44,570 --> 00:01:47,148
+with identical candidate pools,
+
+38
+00:01:47,468 --> 00:01:51,415
+GEMTRA solved 26. Independent matching solved 12.
+
+39
+00:01:53,454 --> 00:01:57,296
+Reply 404. The right video, the right events, the right order.

@@ -8,6 +8,8 @@ remotion/node_modules/
 remotion/public/mix.wav
 audio_v2/music_bed.wav
 audio_v2/interface_fx.wav
+# full-mix backups kept next to each closing variant (regenerable with tools/make_audio_v2.py)
+audio_v2/*/mix_*.wav
 output/*
 !output/874_MPV.mp4
 !output/874_MPV.srt
@@ -16,6 +18,7 @@ output/*
 !output/review_frames/
 # picked versions ver1..ver10 and the viewer (see output/VERSIONS.md)
 !output/874_MPV_ver*.mp4
+!output/874_MPV_ver*.srt
 !output/VERSIONS.md
 !output/viewer.html
 # not-picked variants, kept for reference

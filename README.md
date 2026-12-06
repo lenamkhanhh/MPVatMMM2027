@@ -4,8 +4,8 @@ Video 2 phút cho **Reply 404 at VBS 2027: Interactive Video Retrieval with Mult
 
 ## Bản để xem
 
-- **Bản mới nhất: `output/874_MPV_ver10_khop-giong-7-cho.mp4`** (code `remotion/src_v2w/`). Các bản `ver1`…`ver10`, code của từng bản và khác biệt giữa chúng ở `output/VERSIONS.md`; xem tất cả bằng `output/viewer.html` (server tĩnh tại thư mục repo, ví dụ `python -m http.server 8791`, rồi mở `http://localhost:8791/output/viewer.html`).
-- `output/874_MPV.mp4` là **bản nộp BTC**, bản sao y hệt ver10 (v2b cũ ở `output/archive/`).
+- **Bản mới nhất: `output/874_MPV_ver15_never-not-found.mp4`** (code `remotion/src_v3b/`). Các bản `ver1`…`ver10`, code của từng bản và khác biệt giữa chúng ở `output/VERSIONS.md`; xem tất cả bằng `output/viewer.html`: chạy `python tools/serve_viewer.py` (server tĩnh có hỗ trợ Range nên video tua được; `python -m http.server` thì không tua được) rồi mở `http://localhost:8791/output/viewer.html`.
+- `output/874_MPV.mp4` là **bản nộp BTC**, bản sao y hệt ver15; `output/874_MPV.srt` là phụ đề của nó (v2b cũ ở `output/archive/`).
 - `output/874_MPV.mp4`: 1920×1080, 30 fps, H.264 + AAC stereo, đúng 120 s. Lời đọc tiếng Anh, phụ đề in sẵn trong hình, nhạc nền gốc và âm thanh giao diện.
 - `output/874_MPV.srt`: phụ đề rời.
 - `output/verification.json`: thông số kỹ thuật, loudness, các đoạn im lặng, SHA-256.
